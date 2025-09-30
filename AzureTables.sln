@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureTables", "AzureTables\AzureTables.csproj", "{4A17F1C1-5FE1-4278-B986-8405329D684A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A17F1C1-5FE1-4278-B986-8405329D684A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A17F1C1-5FE1-4278-B986-8405329D684A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A17F1C1-5FE1-4278-B986-8405329D684A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A17F1C1-5FE1-4278-B986-8405329D684A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DCE02BFD-242D-4CCE-9DBF-9879851B6E71}
+	EndGlobalSection
+EndGlobal
